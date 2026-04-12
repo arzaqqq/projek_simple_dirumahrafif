@@ -1,6 +1,12 @@
 import React from 'react'
+import { Post } from '../types/post'
 
-function PostList({ posts }) {
+
+interface PostListProps {
+  posts: Post[];
+}
+
+function PostList({ posts }: PostListProps) {
   return (
      <div className='post-list'>
       {posts.map(post => (
